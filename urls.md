@@ -1,6 +1,6 @@
 # Anna's Archive 网址列表
 
-> 最后更新时间: 2026-11-30T06:38:30.287755+00:00
+> 最后更新时间: 2026-12-01T14:41:53.089012+00:00
 
 > 数据来源: [https://en.wikipedia.org/wiki/Anna%27s_Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive)
 
